@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "LEXORA",
+    "slug": "lexora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f1117"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cm.lexora.app",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "LEXORA a besoin d'accéder à la caméra pour scanner des documents juridiques",
+        "NSMicrophoneUsageDescription": "LEXORA a besoin d'accéder au microphone pour les consultations vocales",
+        "NSLocationWhenInUseUsageDescription": "LEXORA a besoin de votre position pour trouver des avocats près de vous"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f1117"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "cm.lexora.app",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "meta": {
+        "description": "LEXORA - Assistant juridique camerounais spécialisé en droit OHADA",
+        "keywords": "lexora, droit camerounais, OHADA, avocat, juridique, Cameroun",
+        "author": "LEXORA Team"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "lexora-6d271"
+      }
+    }
+  }
+}
